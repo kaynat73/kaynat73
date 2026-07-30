@@ -54,7 +54,7 @@ Currently expanding into <b>Python Backend</b>, <b>Generative AI</b>, and <b>AI 
 
 #### Backend
 
-`Python` · `Flask` · `REST API` · `PostgreSQL` · `psycopg2`
+`Python` · `Flask` · `REST API` 
 
 #### AI / ML
 
@@ -79,15 +79,15 @@ Currently expanding into <b>Python Backend</b>, <b>Generative AI</b>, and <b>AI 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kaynat73&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaynat73&theme=tokyonight"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaynat73&layout=compact&theme=tokyonight"/>
 </p>
 
 ---

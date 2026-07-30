@@ -83,14 +83,12 @@ Currently expanding into <b>Python Backend</b>, <b>Generative AI</b>, and <b>AI 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaynat73&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=kaynat73&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaynat73&layout=compact&theme=tokyonight"/>
-</p>
-
----
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaynat73&layout=compact&theme=tokyonight" />
+</p>---
 
 ### 💡 Quote
 

@@ -5,6 +5,9 @@
 <p align="center">
 Building scalable web applications, intelligent products, and user-focused software solutions.
 </p>
+<p align="center">
+Software Developer | Full-Stack Development | React.js | Next.js | JavaScript | Python | Flask | SQL | AI Applications
+</p>
 
 ---
 

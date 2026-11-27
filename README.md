@@ -1,4 +1,4 @@
-# Hi, I'm Kaynat Shaikh 👋
+<h1 align="center">Hi, I'm Kaynat Shaikh 👋</h1>
 
 <h3 align="center">Software Developer | Full-Stack Development | AI-Powered Applications</h3>
 

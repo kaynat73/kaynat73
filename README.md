@@ -1,91 +1,89 @@
-<h1 align="center">Hi, I'm Kaynat Shaikh 👋</h1>
-<h3 align="center">
-Frontend Developer · AI Enthusiast · Full-Stack Learner
-</h3>
+# Hi, I'm Kaynat Shaikh 👋
+
+<h3 align="center">Software Developer | Full-Stack Development | AI-Powered Applications</h3>
 
 <p align="center">
-Passionate about building modern web applications with <b>React & Next.js</b>. <br/>
-Currently expanding into <b>Python Backend</b>, <b>Generative AI</b>, and <b>AI Agents</b>.
+Building scalable web applications, intelligent products, and user-focused software solutions.
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 💼 Frontend Developer with **3+ years of experience**
-- ⚛️ Specialized in **React.js, Next.js, JavaScript & TypeScript**
-- 🎨 Love creating clean, responsive & user-friendly interfaces
-- 🐍 Currently learning **Python, Flask, PostgreSQL & Backend Development**
-- 🤖 Exploring **Generative AI, AI Agents & Agentic AI**
-- 📊 Worked on **Mutual Fund Investment Platform** and enterprise dashboard applications
-- 🚀 Built AI-powered products like **FundFlare** at **Investigen.ai**
-- 🌱 Constantly improving my **DSA, System Design & Problem Solving** skills
-- 🎯 Goal: Become a highly skilled Full-Stack AI Engineer
+- 💼 Software Developer with **3+ years of professional experience**
+- 💻 Experienced in designing, developing, and enhancing end-to-end web applications
+- ⚛️ Strong expertise in **JavaScript, TypeScript, React.js, and Next.js**
+- 🐍 Experienced in **Python, Flask, SQL, and REST API development**
+- 🗄️ Working with databases, backend services, and application architecture
+- 🤖 Exploring **Generative AI, LLMs, AI Agents, and Agentic AI**
+- 🚀 Contributed to AI-powered products and enterprise-level applications at **Investigen.ai**
+- 📊 Experience building financial technology products, analytics dashboards, and business applications
+- 🌱 Continuously improving my skills in **System Design, DSA, Backend Engineering, and AI integration**
+
+**My focus:** Building complete software solutions by combining frontend engineering, backend development, databases, and AI technologies.
 
 ---
 
-### 🌐 Connect with Me
+### 🌐 Connect With Me
 
 <p align="left">
-  <a href="mailto:YOUR_EMAIL">
-    📧 <b>Email</b>: shaikhkaynat06@gmail.com
-  </a><br/>
-
-  <a href="YOUR_LINKEDIN" target="_blank">
-    💼 <b>https://www.linkedin.com/in/kaynat-shaikh-6732a921a/</b>
-  </a><br/>
-
-  <a href="YOUR_GITHUB" target="_blank">
-    🐙 <b>https://github.com/kaynat73</b>
-  </a>
+  📧 Email: <a href="mailto:shaikhkaynat06@gmail.com">shaikhkaynat06@gmail.com</a><br/>
+  💼 LinkedIn: <a href="https://www.linkedin.com/in/kaynat-shaikh-6732a921a/">Connect with me</a><br/>
+  🐙 GitHub: <a href="https://github.com/kaynat73">kaynat73</a>
 </p>
 
 ---
 
-### 🛠 Tech Stack
+### 🛠 Technical Skills
 
-#### Languages
+**Programming Languages**
 
-`JavaScript`  · `Python` · `SQL`
+`JavaScript` `TypeScript` `Python` `SQL`
 
-#### Frontend
+**Frontend Engineering**
 
-`React.js` · `Next.js` · `Redux` · `HTML5` · `CSS3` · `Tailwind CSS` · `Chakra UI`
+`React.js` `Next.js` `Redux` `HTML5` `CSS3` `Tailwind CSS` `Chakra UI`
 
-#### Backend
+**Backend Engineering**
 
-`Python` · `Flask` · `REST API` 
+`Python` `Flask` `REST APIs` `Node.js (Learning)`
 
-#### AI / ML
+**Databases**
 
-`Generative AI` · `LLMs` · `AI Agents` · `Agentic AI` · `Prompt Engineering`
+`PostgreSQL` `SQL Server` `Database Design`
 
-#### Tools
+**AI & Emerging Technologies**
 
-`Git` · `GitHub` · `Figma` · `VS Code` · `Postman`
+`Generative AI` `LLMs` `AI Agents` `Agentic AI` `Prompt Engineering`
 
----
+**Development Tools**
 
-### 📌 Featured Projects
-
-- 🤖 **FundFlare** – AI-powered content generation platform
-- 📈 **Mutual Fund Reporting System** – Flask + PostgreSQL
-- 📊 **Scheme Shortlisting & Analytics Dashboard**
-- 🌍 **Travel Booking Website**
-- 🎨 Multiple responsive React & Next.js applications
+`Git` `GitHub` `VS Code` `Postman` `Figma`
 
 ---
 
-### 📈 GitHub Stats
+### 💡 Featured Projects
 
+- 🤖 **FundFlare** – AI-powered platform for generating marketing and compliance content.
+- 📈 **Mutual Fund Reporting System** – Financial reporting and analytics application using Flask and SQL.
+- 📊 **Scheme Shortlisting & Analytics Platform** – Data-driven mutual fund analytics and predictive insights.
+- 🌍 **Travel Booking Application** – Responsive web application with modern UI and application workflows.
+- 💻 **Web Application Development** – Multiple React.js and Next.js applications with reusable components and API integrations.
 
+---
+
+### 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaynat73&show_icons=true&theme=tokyonight" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kaynat73&theme=tokyonight" />
 </p>
 
+---
 
+### 💡 My Developer Philosophy
 
-### 💡 Quote
-
-> *"Keep building. Keep learning. Every project brings you one step closer to mastery."*
+> "I don't just build interfaces. I build solutions that solve real-world problems."</p>
